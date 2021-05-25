@@ -1,1 +1,4 @@
-Welcome to the brainstorm wiki!
+## MEETING NOTES
+
+- [MEETING_1](https://github.com/soen490-inception/brainstorm/wiki/MEETING_1-(2021-05-16))
+- [MEETING_2](https://github.com/soen490-inception/brainstorm/wiki/MEETING_2-(2021-05-23))
